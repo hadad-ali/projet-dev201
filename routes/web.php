@@ -37,8 +37,8 @@ Route::get('/bonjour/{nom}', function ($nom) {
 
 // 404
 
-
-// 1 ROUTE  => 1 view
+// a faire , creation d' 1 ROUTE  => 1 view
 // bonjour/h/ali => bonjour Mr Ali
 // bonjour/f/sanae => bonjour Madame sanae
 // bonjour/xyz/mohamed => bonjour mohamed
+
